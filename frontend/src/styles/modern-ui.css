@@ -1,0 +1,24 @@
+/* JavaAPEX migration support stylesheet.
+
+ *
+
+ * Original JSP/JSF styles are preserved verbatim in
+
+ * original-jsp-styles.css and external Bootstrap/Font Awesome stylesheets are
+
+ * linked by the generated index.html.
+
+ *
+
+ * This file deliberately does NOT redefine Bootstrap classes, body colors, or
+
+ * layout containers. Doing so previously introduced a blue theme that was not
+
+ * present in the source application.
+
+ *
+
+ * Detected source colors: #ebf5fb, #2980b9, #eafaf1, #27ae60, #fef9e7, #f39c12, #7f8c8d, #2c3e50, #1e3c72, #2a5298, #34495e, #3498db
+
+ */
+
